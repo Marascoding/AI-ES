@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: game
+  web:
+    error:
+      include-message: always
+server:
+  port: 8080
+logging:
+  level:
+    com:
+      springframework:
+        security: DEBUG
+springdoc:
+  api-docs:
+    enabled: true
+    path: /users-svc/v3/api-docs
+  swagger-ui:
+    enabled: true
+    config-url: /v3/api-docs/swagger-config
+    path: /swagger-ui.html
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
